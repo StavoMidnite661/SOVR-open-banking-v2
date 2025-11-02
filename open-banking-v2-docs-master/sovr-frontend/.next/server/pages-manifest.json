@@ -1,0 +1,10 @@
+{
+  "/_app": "pages/_app.js",
+  "/_error": "pages/_error.js",
+  "/_document": "pages/_document.js",
+  "/api/create-live-payment": "pages/api/create-live-payment.js",
+  "/": "pages/index.js",
+  "/live-payment": "pages/live-payment.js",
+  "/blockchain-payment": "pages/blockchain-payment.js",
+  "/diagnostic": "pages/diagnostic.js"
+}

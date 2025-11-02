@@ -1,0 +1,23 @@
+{
+  "name": "compliant-fin-messaging",
+  "version": "1.0.0",
+  "scripts": {
+    "compile": "hardhat compile",
+    "clean": "hardhat clean",
+    "test": "hardhat test",
+    "deploy:mumbai": "hardhat run --network mumbai scripts/deploy.js",
+    "deploy:polygon": "hardhat run --network polygon scripts/deploy.js",
+    "verify:mumbai": "hardhat verify --network mumbai <DEPLOYED_ADDRESS> \"<INITIAL_OWNER_ADDRESS>\"",
+    "verify:polygon": "hardhat verify --network polygon <DEPLOYED_ADDRESS> \"<INITIAL_OWNER_ADDRESS>\""
+  },
+  "devDependencies": {
+    "@nomiclabs/hardhat-ethers": "^2.2.2",
+    "@nomiclabs/hardhat-etherscan": "^3.1.0",
+    "dotenv": "^16.0.0",
+    "ethers": "^5.7.2",
+    "hardhat": "^2.16.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.3"
+  }
+}
